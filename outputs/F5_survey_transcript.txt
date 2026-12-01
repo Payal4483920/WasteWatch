@@ -1,0 +1,4 @@
+WasteWatch - Survey access
+Survey link: https://docs.google.com/forms/d/e/1FAIpQLSdK92SnH9n2Y4gDzfAlb3TlAFD_Qxnv2pm07FCto1FiAuAh7A/viewform
+QR image: Wastewatch_Survey_QR.png
+Browser launch is optional from the menu.

@@ -1,0 +1,10 @@
+test_add_report_and_auto_id (test_wastewatch.WasteWatchTests.test_add_report_and_auto_id) ... ok
+test_invalid_input_rejected (test_wastewatch.WasteWatchTests.test_invalid_input_rejected) ... ok
+test_search_and_status_filter (test_wastewatch.WasteWatchTests.test_search_and_status_filter) ... ok
+test_summary_counts (test_wastewatch.WasteWatchTests.test_summary_counts) ... ok
+test_update_status (test_wastewatch.WasteWatchTests.test_update_status) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK

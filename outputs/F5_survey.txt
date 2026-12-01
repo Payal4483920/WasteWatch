@@ -1,0 +1,20 @@
+Welcome to WasteWatch - Community Waste Reporting
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Survey link: https://docs.google.com/forms/d/e/1FAIpQLSdK92SnH9n2Y4gDzfAlb3TlAFD_Qxnv2pm07FCto1FiAuAh7A/viewform
+Survey QR image: /tmp/tmpl00xyvw3/Wastewatch_Survey_QR.png
+Open survey in your browser? (y/n): 
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Thank you for using WasteWatch. Goodbye!

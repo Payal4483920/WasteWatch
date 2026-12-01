@@ -1,0 +1,2 @@
+# Core WasteWatch application uses only the Python standard library.
+# Optional QR regeneration: qrcode[pil]>=7.4

@@ -1,0 +1,25 @@
+Welcome to WasteWatch - Community Waste Reporting
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Search text (press Enter for all): 1. All / 2. Open / 3. In Progress / 4. Resolved
+Status filter: 
+ID       | Category         | Location             | Priority | Status
+------------------------------------------------------------------------------
+WW-0001  | Litter           | Main Gate            | High     | Open
+
+1 report(s) shown.
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Thank you for using WasteWatch. Goodbye!

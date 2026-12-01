@@ -1,0 +1,7 @@
+WasteWatch - Dashboard (one sample report)
+Total reports: 1
+Open: 0
+In Progress: 1
+Resolved: 0
+Reports by category: Litter 1; other categories 0
+High-priority unresolved reports: 1

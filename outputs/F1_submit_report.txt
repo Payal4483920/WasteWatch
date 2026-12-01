@@ -1,0 +1,23 @@
+Welcome to WasteWatch - Community Waste Reporting
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: 
+-- Submit a waste report --
+Your name: Waste location: 1. Litter / 2. Overflowing bin / 3. Illegal dumping / 4. Plastic waste / 5. Other
+Category number: Describe the issue: 1. Low / 2. Medium / 3. High
+Priority number: Report submitted successfully. Your ID is WW-0001.
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Thank you for using WasteWatch. Goodbye!

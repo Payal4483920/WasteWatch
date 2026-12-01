@@ -1,0 +1,3 @@
+WasteWatch - sample run (report ID: WW-0001)
+Selected new status: In Progress
+Output: WW-0001 updated to In Progress.

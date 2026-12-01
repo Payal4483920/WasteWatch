@@ -1,0 +1,4 @@
+WasteWatch - sample run (search query: gate; status: All)
+ID       | Category         | Location             | Priority | Status
+WW-0001  | Litter           | Main Gate            | High     | Open
+1 report(s) shown.

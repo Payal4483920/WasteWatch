@@ -1,0 +1,3 @@
+WasteWatch - sample run (input shown for clarity)
+Input: Asha | Main Gate | Litter | Plastic wrappers near gate | High
+Output: Report submitted successfully. Your ID is WW-0001.

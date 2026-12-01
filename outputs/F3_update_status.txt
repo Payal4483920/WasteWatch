@@ -1,0 +1,20 @@
+Welcome to WasteWatch - Community Waste Reporting
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Report ID: 1. Open / 2. In Progress / 3. Resolved
+New status number: WW-0001 updated to In Progress.
+
+========== WASTEWATCH ==========
+1. Submit a waste report
+2. View / search reports
+3. Update report status
+4. View dashboard summary
+5. Open survey / show QR location
+0. Exit
+Choose an option: Thank you for using WasteWatch. Goodbye!
